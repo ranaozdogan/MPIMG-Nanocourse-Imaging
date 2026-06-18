@@ -1,0 +1,20 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Data files (too large for git)
+data/raw/*.csv
+data/processed/*.csv
+
+# System
+.DS_Store
+Thumbs.db
+
+# Figures — optional, uncomment to track PDFs
+# figures/*.pdf
